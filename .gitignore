@@ -1,0 +1,10 @@
+# Microsoft Office Temporary Files
+~*
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# OS Junk Files
+Thumbs.db
+desktop.ini
+.DS_Store
